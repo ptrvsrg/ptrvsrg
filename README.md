@@ -103,9 +103,9 @@ spec:
 ## :newspaper: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#247](https://github.com/deckhouse/lib-helm/pull/247) in [deckhouse/lib-helm](https://github.com/deckhouse/lib-helm)
-2. 🗣 Commented on [#3919](https://github.com/kubernetes-sigs/vsphere-csi-driver/issues/3919#issuecomment-7696688351) in [kubernetes-sigs/vsphere-csi-driver](https://github.com/kubernetes-sigs/vsphere-csi-driver)
-3. 💪 Opened PR [#247](https://github.com/deckhouse/lib-helm/pull/247) in [deckhouse/lib-helm](https://github.com/deckhouse/lib-helm)
-4. ℹ️ Assigned PR [#247](https://github.com/deckhouse/lib-helm/pull/247) in [deckhouse/lib-helm](https://github.com/deckhouse/lib-helm)
-5. ❌ Closed PR [#23058](https://github.com/deckhouse/deckhouse/pull/23058) in [deckhouse/deckhouse](https://github.com/deckhouse/deckhouse)
+1. 🗣 Commented on [#20](https://github.com/Evgueni-Petrov-aka-espetrov/TestDriver/issues/20#issuecomment-8187882472) in [Evgueni-Petrov-aka-espetrov/TestDriver](https://github.com/Evgueni-Petrov-aka-espetrov/TestDriver)
+2. 🗣 Commented on [#1](https://github.com/ptrvsrg/litellm-memory-mcp/pull/1#issuecomment-8179746956) in [ptrvsrg/litellm-memory-mcp](https://github.com/ptrvsrg/litellm-memory-mcp)
+3. 🗣 Commented on [#2](https://github.com/ptrvsrg/litellm-memory-mcp/pull/2#issuecomment-8179744121) in [ptrvsrg/litellm-memory-mcp](https://github.com/ptrvsrg/litellm-memory-mcp)
+4. 🗣 Commented on [#3](https://github.com/ptrvsrg/litellm-memory-mcp/pull/3#issuecomment-8179741426) in [ptrvsrg/litellm-memory-mcp](https://github.com/ptrvsrg/litellm-memory-mcp)
+5. 🎉 Merged PR [#247](https://github.com/deckhouse/lib-helm/pull/247) in [deckhouse/lib-helm](https://github.com/deckhouse/lib-helm)
 <!--END_SECTION:activity-->
